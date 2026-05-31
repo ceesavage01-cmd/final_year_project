@@ -1,0 +1,24 @@
+UNIDEL Tracker - Client Quick Start (Fresh Windows PC)
+======================================================
+
+Files you should have:
+- install.bat
+- start_client.bat
+- CLIENT_QUICKSTART.txt
+
+How to run:
+1) Double-click install.bat (first time only)
+2) Wait until installation completes
+3) Double-click start_client.bat
+4) Use:
+   - Home:  http://127.0.0.1:5000/
+   - Admin: http://127.0.0.1:5000/admin/map
+
+How to stop:
+- In the black terminal window, press Ctrl+C
+
+Notes:
+- install.bat auto-installs Python on supported Windows systems (via winget) and installs all required backend packages.
+- No Node.js, Flutter, or Docker installation is needed for client web use.
+- If Windows SmartScreen appears, click "More info" then "Run anyway".
+- Keep all files in the same folder.

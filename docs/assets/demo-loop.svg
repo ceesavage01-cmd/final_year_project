@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="UNIDEL Tracker animated product demo loop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08142a"/>
+      <stop offset="100%" stop-color="#12324a"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6fffe9"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#bg)" rx="22"/>
+
+  <g transform="translate(70 70)">
+    <rect width="460" height="380" rx="18" fill="#0d2139"/>
+    <text x="26" y="42" fill="#d9f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Mobile Tracker Feed</text>
+    <rect x="26" y="70" width="408" height="275" rx="14" fill="#132b49"/>
+    <path d="M56 300 C140 180, 220 330, 320 230 S420 260, 416 210" fill="none" stroke="url(#stroke)" stroke-width="4" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;-140" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="110" cy="248" r="7" fill="#6fffe9"><animate attributeName="r" values="7;12;7" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="248" cy="270" r="7" fill="#ffd166"><animate attributeName="r" values="7;12;7" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="236" r="7" fill="#ff6b6b"><animate attributeName="r" values="7;12;7" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="translate(660 70)">
+    <rect width="470" height="380" rx="18" fill="#0d2139"/>
+    <text x="26" y="42" fill="#d9f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Admin Map Live Sessions</text>
+    <rect x="26" y="70" width="418" height="275" rx="14" fill="#132b49"/>
+    <g fill="#b8f7f0" font-family="Consolas, monospace" font-size="14">
+      <text x="48" y="108">session_001 | speed 8.2 km/h</text>
+      <text x="48" y="136">session_002 | speed 7.9 km/h</text>
+      <text x="48" y="164">session_003 | speed 9.1 km/h</text>
+    </g>
+    <rect x="48" y="194" width="360" height="16" rx="8" fill="#1c3d5f"/>
+    <rect x="48" y="194" width="60" height="16" rx="8" fill="#6fffe9">
+      <animate attributeName="width" values="40;320;60" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="398" cy="306" r="10" fill="#2bd17e"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+    <text x="48" y="310" fill="#d9f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="15">Realtime channel connected</text>
+  </g>
+
+  <g fill="#d9f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="17">
+    <text x="76" y="488">Animated Preview: Location stream -> Distance engine -> Admin visualization</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+.venv_client/
+.venv_build/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Build outputs
+backend/build/
+backend/dist/
+backend/instance/
+instance/
+dist_client/
+*.exe
+*.pdb
+*.pkg
+*.pyz
+*.zip
+*.spec
+
+# Flutter ephemeral and build outputs
+frontend/unidel_tracker/windows/flutter/ephemeral/
+frontend/unidel_tracker/build/
+frontend/unidel_tracker/.dart_tool/
+frontend/unidel_tracker/.flutter-plugins
+frontend/unidel_tracker/.flutter-plugins-dependencies
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and credentials
+.env
+password.txt
+LOGIN_CREDENTIALS.txt
+
+# IDE and system
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Installer state markers
+.client_install_complete
+
+# Local pycs / caches
+*.toc
+*.html
+localpycs/
+
+# Word docs
+*.docx
